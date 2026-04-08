@@ -56,3 +56,4 @@ Full machine-readable blog index: https://reshapr.io/blog.md
 - About (agent-readable): https://reshapr.io/about.md
 - Community (agent-readable): https://reshapr.io/community.md
 - GitHub: https://github.com/reshaprio/reshapr.io
+
